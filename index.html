@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Basket - Fresh Groceries Delivered</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="Basket Logo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'"/>
+        <span class="logo-fallback"><i class="fa-solid fa-basket-shopping"></i> Basket</span>
+      </a>
+      <div class="search-bar">
+        <i class="fa fa-search"></i>
+        <input type="text" placeholder="Search for Products..." />
+      </div>
+      <nav class="nav-links">
+        <a href="index.html"><i class="fa fa-home"></i> Home</a>
+        <a href="about.html"><i class="fa fa-list"></i> Lists</a>
+        <a href="services.html"><i class="fa fa-shopping-cart"></i> Cart</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <i class="fa fa-bars"></i>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="contact.html">Contact</a>
+    </div>
+  </header>
+
+  <!-- ===== HERO SECTION ===== -->
+  <section class="hero">
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <h1>Fresh Groceries Delivered to<br/>Your Doorstep</h1>
+        <p>Shop from local vendors, enjoy fast delivery,<br/>and save time on your daily shopping.</p>
+        <div class="hero-buttons">
+          <button class="btn-outline">Smart Lists</button>
+          <button class="btn-outline">Best Prices</button>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="images/hero-basket.png" alt="Grocery Basket" onerror="this.src='https://images.unsplash.com/photo-1542838132-92c53300491e?w=420&q=80'"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SHOP BY CATEGORY ===== -->
+  <section class="section shop-category">
+    <div class="container">
+      <div class="section-header">
+        <h2>Shop By Category</h2>
+        <button class="see-more-btn">See more</button>
+      </div>
+      <div class="category-icons">
+        <div class="cat-item">
+          <img src="images/cat-fruits.png" alt="Fruits" onerror="this.src='https://images.unsplash.com/photo-1619546813926-a78fa6372cd2?w=100&q=80'"/>
+          <span>Fruits</span>
+        </div>
+        <div class="cat-item">
+          <img src="images/cat-vegetables.png" alt="Vegetables" onerror="this.src='https://images.unsplash.com/photo-1540420773420-3366772f4999?w=100&q=80'"/>
+          <span>Vegetables</span>
+        </div>
+        <div class="cat-item">
+          <img src="images/cat-rice.png" alt="Rice & Grains" onerror="this.src='https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?w=100&q=80'"/>
+          <span>Rice & Grains</span>
+        </div>
+        <div class="cat-item">
+          <img src="images/cat-pulses.png" alt="Pulses & Lentils" onerror="this.src='https://images.unsplash.com/photo-1612257416648-bfb16c5a2e9b?w=100&q=80'"/>
+          <span>Pulses & Lentils</span>
+        </div>
+        <div class="cat-item">
+          <img src="images/cat-dairy.png" alt="Dairy & Eggs" onerror="this.src='https://images.unsplash.com/photo-1550583724-b2692b85b150?w=100&q=80'"/>
+          <span>Dairy & Eggs</span>
+        </div>
+        <div class="cat-item">
+          <img src="images/cat-bakery.png" alt="Bakery" onerror="this.src='https://images.unsplash.com/photo-1509440159596-0249088772ff?w=100&q=80'"/>
+          <span>Bakery</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR CATEGORIES ===== -->
+  <section class="section popular-categories">
+    <div class="container">
+      <div class="section-header">
+        <h2>Popular Categories</h2>
+        <button class="see-more-btn">See more</button>
+      </div>
+      <div class="product-grid four-col">
+        <div class="product-card">
+          <img src="images/onions.png" alt="Onions" onerror="this.src='https://images.unsplash.com/photo-1618512496248-a07fe83aa8cb?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Onions</h4>
+          <p class="prod-desc">Premium quality onions for everyday cooking</p>
+          <span class="price">$30</span>
+        </div>
+        <div class="product-card">
+          <img src="images/potatoes.png" alt="Potatoes" onerror="this.src='https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Potatoes</h4>
+          <p class="prod-desc">Fresh potatoes, versatile for all your dishes</p>
+          <span class="price">$25</span>
+        </div>
+        <div class="product-card">
+          <img src="images/basmati.png" alt="Basmati Rice" onerror="this.src='https://images.unsplash.com/photo-1536304929831-ee1ca9d44906?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Basmati Rice</h4>
+          <p class="prod-desc">Premium quality aged basmati rice</p>
+          <span class="price">$180</span>
+        </div>
+        <div class="product-card">
+          <img src="images/tomatoes.png" alt="Fresh Tomatoes" onerror="this.src='https://images.unsplash.com/photo-1592841200221-a6898f307baa?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Fresh Tomatoes</h4>
+          <p class="prod-desc">Fresh and ripe tomatoes, perfect for salads and cooking</p>
+          <span class="price">$45</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PICK FRESH BANNER ===== -->
+  <section class="banner-green">
+    <div class="container banner-inner">
+      <div class="banner-text">
+        <h2>Pick Fresh. Eat Fresh.<br/>Delivered Daily</h2>
+        <p>We deliver everything you need straight to your door.</p>
+        <a href="services.html" class="btn-dark"><i class="fa fa-arrow-right"></i> Shop Fresh Produce</a>
+      </div>
+      <div class="banner-image">
+       <img ">
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TODAY'S FRESH PICKS ===== -->
+  <section class="section fresh-picks">
+    <div class="container">
+      <div class="section-header">
+        <h2>Today's Fresh Picks</h2>
+        <button class="see-more-btn">See more</button>
+      </div>
+      <div class="product-grid four-col">
+        <div class="product-card">
+          <img src="images/spinach.png" alt="Spinach" onerror="this.src='https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Spinach</h4>
+          <p class="prod-desc">Fresh organic spinach, rich in nutrients</p>
+          <span class="price">$40</span>
+        </div>
+        <div class="product-card">
+          <img src="images/oranges.png" alt="Oranges" onerror="this.src='https://images.unsplash.com/photo-1547036967-23d11aacaee0?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Oranges</h4>
+          <p class="prod-desc">Juicy oranges packed with vitamin C</p>
+          <span class="price">$180</span>
+        </div>
+        <div class="product-card">
+          <img src="images/apples.png" alt="Apples" onerror="this.src='https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Apples</h4>
+          <p class="prod-desc">Crispy and sweet apples</p>
+          <span class="price">$120</span>
+        </div>
+        <div class="product-card">
+          <img src="images/bananas.png" alt="Bananas" onerror="this.src='https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Bananas</h4>
+          <p class="prod-desc">Fresh and naturally ripened bananas</p>
+          <span class="price">$100</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MOST SELLING PRODUCTS ===== -->
+  <section class="section most-selling">
+    <div class="container">
+      <div class="section-header">
+        <h2>Most Selling Products</h2>
+        <button class="see-more-btn">See more</button>
+      </div>
+      <div class="product-grid four-col">
+        <div class="product-card">
+          <img src="images/chicken-breast.png" alt="Chicken Breast" onerror="this.src='https://images.unsplash.com/photo-1604503468506-a8da13d82791?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4 class="meat-title">Chicken Breast</h4>
+          <p class="prod-desc">Fresh boneless chicken breast</p>
+          <span class="price">$500</span>
+        </div>
+        <div class="product-card">
+          <img src="images/fish-fillets.png" alt="Fish Fillets" onerror="this.src='https://images.unsplash.com/photo-1615141982883-c7ad0e69fd62?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4 class="meat-title">Fish Fillets</h4>
+          <p class="prod-desc">Fresh fish fillets, boneless</p>
+          <span class="price">$410</span>
+        </div>
+        <div class="product-card">
+          <img src="images/prawns.png" alt="Prawns" onerror="this.src='https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4 class="meat-title">Prawns</h4>
+          <p class="prod-desc">Fresh prawns, cleaned and deveined</p>
+          <span class="price">$480</span>
+        </div>
+        <div class="product-card">
+          <img src="images/whole-chicken.png" alt="Whole Chicken" onerror="this.src='https://images.unsplash.com/photo-1587593810167-a84920ea0781?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4 class="meat-title">Whole Chicken</h4>
+          <p class="prod-desc">Fresh whole chicken, farm-raised</p>
+          <span class="price">$200</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== APP DOWNLOAD BANNER ===== -->
+  <section class="banner-app">
+    <div class="container app-banner-inner">
+      <div class="app-text">
+        <h2>Fill your cart with farm-fresh goodness today</h2>
+        <p>Shop farm-fresh groceries,daily essentials,and exclusive deals delivered straight to your door.</p>
+        <div class="app-buttons">
+          <a href="#" class="app-btn"><i class="fab fa-apple"></i> App Store</a>
+          <a href="#" class="app-btn"><i class="fab fa-google-play"></i> Google Play</a>
+        </div>
+      </div>
+      <div class="app-image">
+        <img src="images/app-banner.png" alt="App Banner" onerror="this.src='https://images.unsplash.com/photo-1542838132-92c53300491e?w=400&q=80'"/>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== POPULAR CATEGORIES JUST FOR YOU ===== -->
+  <section class="section popular-for-you">
+    <div class="container">
+      <div class="section-header">
+        <h2>Popular Categories just for you</h2>
+        <button class="see-more-btn">See more</button>
+      </div>
+      <div class="product-grid four-col">
+        <div class="product-card">
+          <img src="images/milk.png" alt="Fresh Milk" onerror="this.src='https://images.unsplash.com/photo-1550583724-b2692b85b150?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Fresh Milk</h4>
+          <p class="prod-desc">Farm fresh full cream milk</p>
+          <span class="price">$100</span>
+        </div>
+        <div class="product-card">
+          <img src="images/eggs.png" alt="Eggs" onerror="this.src='https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Eggs</h4>
+          <p class="prod-desc">Fresh farm eggs, rich in protein</p>
+          <span class="price">$120</span>
+        </div>
+        <div class="product-card">
+          <img src="images/yogurt.png" alt="Yogurt" onerror="this.src='https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Yogurt</h4>
+          <p class="prod-desc">Creamy fresh yogurt</p>
+          <span class="price">$100</span>
+        </div>
+        <div class="product-card">
+          <img src="images/butter.png" alt="Butter" onerror="this.src='https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?w=200&q=80'"/>
+          <div class="stars"><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star-half-alt"></i></div>
+          <h4>Butter</h4>
+          <p class="prod-desc">Fresh creamy butter</p>
+          <span class="price">$120</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-logo"><i class="fa-solid fa-basket-shopping"></i> Basket</div>
+        <p>Your trusted online grocery shopping platform. Fresh products delivered to your doorstep.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">Products</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <ul>
+          <li><a href="#">Vegetables</a></li>
+          <li><a href="#">Fruits</a></li>
+          <li><a href="#">Meat & Fish</a></li>
+          <li><a href="#">Dairy & Eggs</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contact Us</h4>
+        <ul>
+          <li><a href="tel:+8801234567890">+880 1234-567890</a></li>
+          <li><a href="mailto:support@basket.com">support@basket.com</a></li>
+          <li>Dhaka, Bangladesh</li>
+          <li>2026 Basket.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>All rights reserved. Made with ❤️ in Bangladesh</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
